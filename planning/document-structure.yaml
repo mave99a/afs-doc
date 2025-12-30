@@ -1,0 +1,88 @@
+project:
+  title: "NeoPaper - 新PC时代的思考"
+  description: "2007-2008年关于未来计算环境的前瞻性探讨及其与现实发展的对照分析"
+
+documents:
+  - title: "概述：NeoPaper 理念"
+    description: "介绍 NeoPaper 的核心理念、创作背景和历史意义，说明文档的结构安排"
+    path: "/overview.md"
+    sourcePaths:
+      - "neopc.md"
+    icon: "lucide:book-open"
+
+  - title: "历史背景：2007-2008年的技术环境"
+    description: "回顾当时的技术环境、云计算发展状况、主流技术趋势和行业格局"
+    path: "/historical-context.md"
+    sourcePaths:
+      - "neopc.md"
+    icon: "lucide:clock"
+
+  - title: "核心思想：新PC时代的构想"
+    description: "完整呈现当时关于新PC时代的原创思考，包括系列文章的核心观点"
+    path: "/core-ideas.md"
+    sourcePaths:
+      - "neopc.md"
+    icon: "lucide:lightbulb"
+    children:
+      - title: "第一篇：起源与初步思考"
+        description: "新PC时代的概念提出、微软战略分析、云计算与PC的关系"
+        path: "/core-ideas/part-1-origins.md"
+        sourcePaths:
+          - "neopc.md"
+
+      - title: "第二篇：网络存储与冯诺伊曼机"
+        description: "网络存储的未来、网络时代的冯诺伊曼结构、SCSI的启示"
+        path: "/core-ideas/part-2-storage-architecture.md"
+        sourcePaths:
+          - "neopc.md"
+
+      - title: "第三篇：操作系统的未来"
+        description: "PC概念的演进、iPhone的启示、操作系统设计思考"
+        path: "/core-ideas/part-3-future-os.md"
+        sourcePaths:
+          - "neopc.md"
+
+      - title: "第五篇：设备管理与控制"
+        description: "Live Mesh分析、Telnet情结、Web Admin、NeoPC设备管理构想"
+        path: "/core-ideas/part-5-device-management.md"
+        sourcePaths:
+          - "neopc.md"
+
+  - title: "预测与现实：当时的想法和现在的对照"
+    description: "对照分析2007-2008年的预测与2023-2025年的现实，审视技术发展的路径"
+    path: "/prediction-vs-reality.md"
+    sourcePaths:
+      - "neopc.md"
+    icon: "lucide:git-compare"
+    children:
+      - title: "已经实现的预言"
+        description: "分析哪些预测已经成为现实，例如云计算普及、多设备协同等"
+        path: "/prediction-vs-reality/realized-predictions.md"
+        sourcePaths:
+          - "neopc.md"
+
+      - title: "走向不同方向的发展"
+        description: "分析哪些发展与当时预测不同，例如移动优先、边缘计算等"
+        path: "/prediction-vs-reality/divergent-paths.md"
+        sourcePaths:
+          - "neopc.md"
+
+      - title: "尚未实现的构想"
+        description: "分析哪些构想尚未实现或部分实现，例如真正的个人云PC等"
+        path: "/prediction-vs-reality/unrealized-visions.md"
+        sourcePaths:
+          - "neopc.md"
+
+  - title: "技术发展的启示"
+    description: "从NeoPaper理念审视技术预测的规律、技术发展的不可预测性和持续价值"
+    path: "/insights.md"
+    sourcePaths:
+      - "neopc.md"
+    icon: "lucide:compass"
+
+  - title: "附录：原始评论与讨论"
+    description: "保留原文中的评论和讨论，展示当时的社区反馈"
+    path: "/appendix-comments.md"
+    sourcePaths:
+      - "neopc.md"
+    icon: "lucide:message-square"
