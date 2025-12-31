@@ -1,10 +1,10 @@
 project:
-  title: "NeoPaper - 新PC时代的思考"
+  title: "NeoPC - 新PC时代的思考"
   description: "2007-2008年关于未来计算环境的前瞻性探讨及其与现实发展的对照分析"
 
 documents:
-  - title: "概述：NeoPaper 理念"
-    description: "介绍 NeoPaper 的核心理念、创作背景和历史意义，说明文档的结构安排"
+  - title: "概述：NeoPC 理念"
+    description: "介绍 NeoPC 的核心理念、创作背景和历史意义，说明文档的结构安排"
     path: "/overview.md"
     sourcePaths:
       - "neopc.md"
@@ -74,7 +74,7 @@ documents:
           - "neopc.md"
 
   - title: "技术发展的启示"
-    description: "从NeoPaper理念审视技术预测的规律、技术发展的不可预测性和持续价值"
+    description: "从NeoPC理念审视技术预测的规律、技术发展的不可预测性和持续价值"
     path: "/insights.md"
     sourcePaths:
       - "neopc.md"
