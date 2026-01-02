@@ -7,21 +7,25 @@ projectName: "AFS - Agentic File System"
 projectDesc: "面向 GenAI 系统的上下文工程文件系统抽象"
 locale: "zh"
 
-# Source
-source:
-  type: "latex-document"
-  path: "afs.tex"
-  description: "AFS 学术论文源文件"
-
 # Documentation settings
 output:
   path: "docs"
   format: "markdown"
 
-projectLogo: ""
-translateLanguages: []
+# README file
+readme: "README.md"
 
-# Publish settings
-publish:
-  enabled: true
-  platform: "docsmith"
+projectVersion: "1.0"
+projectAuthor: "AFS Research Team"
+projectLogo: ""
+
+repository:
+  url: "https://github.com/example/afs"
+  branch: "main"
+
+source:
+  type: "latex-document"
+  path: "afs.tex"
+  description: "AFS 学术论文源文件"
+
+translateLanguages: []
