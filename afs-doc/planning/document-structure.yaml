@@ -1,0 +1,114 @@
+documents:
+  - id: overview
+    title: AFS 概览
+    description: AFS 的核心概念、设计理念和应用价值
+    file: overview.md
+    order: 1
+
+  - id: architecture
+    title: 架构设计
+    description: AFS 文件系统抽象的架构原理和设计约束
+    file: architecture.md
+    order: 2
+    children:
+      - id: architecture-abstraction
+        title: 文件系统抽象
+        description: AFS 作为统一上下文基础设施的设计
+        file: architecture/abstraction.md
+        order: 1
+      
+      - id: architecture-constraints
+        title: 设计约束
+        description: GenAI 系统的架构设计约束分析
+        file: architecture/constraints.md
+        order: 2
+
+  - id: context-repository
+    title: 持久化上下文仓库
+    description: History、Memory 和 Scratchpad 的生命周期管理
+    file: context-repository.md
+    order: 3
+    children:
+      - id: repository-history
+        title: History - 不可变事实来源
+        description: 全局历史记录的存储和追溯
+        file: context-repository/history.md
+        order: 1
+      
+      - id: repository-memory
+        title: Memory - 结构化视图
+        description: 多类型内存的分类和管理策略
+        file: context-repository/memory.md
+        order: 2
+      
+      - id: repository-scratchpad
+        title: Scratchpad - 临时工作空间
+        description: 推理过程中的临时数据管理
+        file: context-repository/scratchpad.md
+        order: 3
+
+  - id: pipeline
+    title: 上下文工程管道
+    description: 上下文的构建、更新和评估流程
+    file: pipeline.md
+    order: 4
+    children:
+      - id: pipeline-constructor
+        title: Context Constructor
+        description: 上下文选择、优先级和压缩
+        file: pipeline/constructor.md
+        order: 1
+      
+      - id: pipeline-updater
+        title: Context Updater
+        description: 上下文的加载和刷新机制
+        file: pipeline/updater.md
+        order: 2
+      
+      - id: pipeline-evaluator
+        title: Context Evaluator
+        description: 输出验证和上下文反馈
+        file: pipeline/evaluator.md
+        order: 3
+
+  - id: implementation
+    title: AIGNE 框架实现
+    description: AFS 在 AIGNE 框架中的技术实现
+    file: implementation.md
+    order: 5
+    children:
+      - id: impl-afs-module
+        title: AFS 模块架构
+        description: SystemFS、FSMemory 和模块化设计
+        file: implementation/afs-module.md
+        order: 1
+      
+      - id: impl-context-ops
+        title: 上下文操作实现
+        description: Constructor、Updater、Evaluator 的代码实现
+        file: implementation/context-ops.md
+        order: 2
+
+  - id: use-cases
+    title: 实战案例
+    description: AFS 的实际应用场景和代码示例
+    file: use-cases.md
+    order: 6
+    children:
+      - id: case-memory-agent
+        title: 案例1：带记忆的对话 Agent
+        description: 使用 AFS 实现持久化记忆
+        file: use-cases/memory-agent.md
+        order: 1
+      
+      - id: case-github-mcp
+        title: 案例2：GitHub MCP 集成
+        description: 通过 AFS 挂载外部服务
+        file: use-cases/github-mcp.md
+        order: 2
+
+  - id: best-practices
+    title: 工程实践指南
+    description: 使用 AFS 的最佳实践和设计模式
+    file: best-practices.md
+    order: 7

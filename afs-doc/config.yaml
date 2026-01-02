@@ -1,0 +1,18 @@
+# Workspace metadata
+workspaceVersion: "1.0"
+createdAt: "2025-01-02T09:00:00Z"
+
+# Project information
+projectName: "AFS - Agentic File System"
+projectDesc: "面向 GenAI 系统的上下文工程文件系统抽象"
+locale: "zh"
+
+# Source
+source:
+  type: "latex-document"
+  path: "afs.tex"
+  description: "AFS 学术论文源文件"
+
+# Documentation settings
+projectLogo: ""
+translateLanguages: []
