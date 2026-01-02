@@ -14,5 +14,14 @@ source:
   description: "AFS 学术论文源文件"
 
 # Documentation settings
+output:
+  path: "docs"
+  format: "markdown"
+
 projectLogo: ""
 translateLanguages: []
+
+# Publish settings
+publish:
+  enabled: true
+  platform: "docsmith"
